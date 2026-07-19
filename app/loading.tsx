@@ -38,11 +38,6 @@ export default function Loading() {
         </div>
       </header>
 
-      <div className="border-y-2 border-emerald-500 bg-black px-4 py-3 text-center">
-        <Skeleton className="mx-auto h-4 w-72 max-w-full bg-zinc-700" />
-        <Skeleton className="mx-auto mt-2 h-3 w-56 max-w-full bg-zinc-700" />
-      </div>
-
       <section className="border-b border-zinc-200 bg-white px-6 py-5 dark:border-zinc-800 dark:bg-zinc-950">
         <div className="mb-3 flex items-center justify-between">
           <Skeleton className="h-6 w-36" />
